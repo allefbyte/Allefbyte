@@ -69,7 +69,7 @@
 
 ```bash
 > Email: allefpablodossantos@gmail.com
-> Instagram: @seuuser
+> 
 ```
 
 ---
